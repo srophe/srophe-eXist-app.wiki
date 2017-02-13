@@ -3,10 +3,10 @@
 Syriaca.org is a digital project for the study of Syriac literature, culture, and history. All publications and software created by Syriaca.org are made available online in a free and open format using the Creative Commons licenses. 
 
 The Syriaca.org web app features: 
+* HTML Record view
 * Search
 * Browse
 * Facets
-* HTML Record view
 * Maps
 * Timelines
 
