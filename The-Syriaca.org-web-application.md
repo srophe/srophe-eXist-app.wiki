@@ -56,7 +56,7 @@ Build the srophe-app-data (https://github.com/srophe/srophe-app-data) package th
 * Navigate to the eXist dashboard
 * ex: http://localhost:8080/exist/apps/dashboard/index.html
 * Click on Package Manager. 
-* Make sure the following libraries are installed before deploying the sropeh-eXist-app (If not they can be installed vial the package manger, using the 'available libraries/repositories filter'):
+* Make sure the following libraries are installed before deploying the srophe-eXist-app (If not they can be installed vial the package manger, using the 'available libraries/repositories filter'):
     * eXist-db Shared apps:  [http://exist-db.org:8098/exist/apps/public-repo/packages/shared.html]
     * JSON Parser and Serializer for XQuery .1.6 + : [https://github.com/joewiz/xqjson]
     * Functx Library: [http://exist-db.org:8098/exist/apps/public-repo/packages/functx.html]
@@ -64,5 +64,5 @@ Build the srophe-app-data (https://github.com/srophe/srophe-app-data) package th
 * Click the blue-gray button in top-left corner to upload your app. 
 * Upload the latest .xar package for both srophe-app-data and srophe-eXist-app repos. (In the “build” folder of each one.) 
 * Install data app
-* Install sropeh-eXist-app 
+* Install srophe-eXist-app 
 * Go to http://localhost:8080/exist/apps/srophe/index.html in your web browser. This is the homepage for the srophe app on your local computer. 
