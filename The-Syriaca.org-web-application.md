@@ -29,13 +29,16 @@ The Syriaca.org web app features:
 * Java 7 or 8 (eXist-db requires: Java 7 or 8)
 
 ## Installing eXist-db
+
 ### Mac OS
 * In the Terminal, type “brew cask install exist-db”
+
 ### Windows
 * Go to http://exist-db.org/exist/apps/homepage/index.html 
 * Click on “Stable Release”
 * Download the .jar file under “Downloads”
 * Click “next” on everything
+
 ### Other
 * See eXist-db Quick start instructions: [http://www.exist-db.org/exist/apps/doc/quickstart.xml](http://www.exist-db.org/exist/apps/doc/quickstart.xml)
 
