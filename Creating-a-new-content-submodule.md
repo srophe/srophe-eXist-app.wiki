@@ -49,17 +49,16 @@ To
 To add/customize new search fields create a search-config.xml file in the new module directory.
 
 search-config.xml example:
-```    <search-config>
-        <!-- Search form label-->
-        <label>Search Subjects</label>
-        <!--  Search form description -->
-        <desc>More detailed search functions are available in each individual <a href="/">publication</a>.</desc>
-        <!-- Search boxes, currently only creates simple text searches using specified xpath, keep the xpath as generic as possible to still get the desired results -->                 
-        <input type="text" label="Headword" name="headword" element="tei:term[@type='headword']" keyboard="yes"/>
-        <input type="text" label="Keyword" element="." name="qs" keyboard="yes"/>
-        <input type="text" label="Related terms" element="tei:entryFree/tei:gloss/tei:term" name="related-terms" keyboard="yes"/>
-    </search-config>```
-
+```
+<search-config>
+    <label>Search Subjects</label>
+    <desc>More detailed search functions are available in each individual <a href="/">publication</a>.</desc>
+    <!-- Keyword -->                            
+    <input type="text" label="Headword" name="headword" element="tei:term[@type='headword']" keyboard="yes"/>
+    <input type="text" label="Keyword" element="." name="qs" keyboard="yes"/>
+    <input type="text" label="Related terms" element="tei:entryFree/tei:gloss/tei:term" name="related-terms" keyboard="yes"/>
+</search-config>
+```
 ### Optional Add facets:
 Add a facet-definition.xml file to the module subdirectory. 
 Facets should be defined according to the EXPath specifications: http://expath.org/spec/facet
