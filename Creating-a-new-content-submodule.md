@@ -40,7 +40,7 @@ to
 `<div data-template="browse:get-all" data-template-collection="subjects">`
 This value corresponds to the eXistdb collection that the data lives in. If not specified the browse path will start at /srophe-data/data
 
-search.html
+### search.html
 Change all data-template-collection attributes to match the directory the data for the new module is stored in: ie 
 <div data-template="browse:get-all" data-template-collection="manuscripts">
 To 
@@ -49,19 +49,39 @@ To
 To add/customize new search fields create a search-config.xml file in the new module directory.
 
 search-config.xml example:
-    <search-config>
-        <!-- Search form label-->
-        <label>Search Subjects</label>
-        <!--  Search form description -->
-        <desc>More detailed search functions are available in each individual <a href="/">publication</a>.</desc>
-        <!-- Search boxes, currently only creates simple text searches using specified xpath, keep the xpath as generic as possible to still get the desired results -->                 
-        <input type="text" label="Headword" name="headword" element="tei:term[@type='headword']" keyboard="yes"/>
-        <input type="text" label="Keyword" element="." name="qs" keyboard="yes"/>
-        <input type="text" label="Related terms" element="tei:entryFree/tei:gloss/tei:term" name="related-terms" keyboard="yes"/>
-    </search-config>
+`    <search-config>`
+        `<!-- Search form label-->`
+        `<label>Search Subjects</label>`
+        `<!--  Search form description -->`
+        `<desc>More detailed search functions are available in each individual <a href="/">publication</a>.</desc>`
+        `<!-- Search boxes, currently only creates simple text searches using specified xpath, keep the xpath as generic as possible to still get the desired results -->                 `
+        `<input type="text" label="Headword" name="headword" element="tei:term[@type='headword']" keyboard="yes"/>`
+        `<input type="text" label="Keyword" element="." name="qs" keyboard="yes"/>`
+        `<input type="text" label="Related terms" element="tei:entryFree/tei:gloss/tei:term" name="related-terms" keyboard="yes"/>`
+    `</search-config>`
 
 ### Optional Add facets:
 Add a facet-definition.xml file to the module subdirectory. 
 Facets should be defined according to the EXPath specifications: http://expath.org/spec/facet
 
-See example: TO COME
+See example: 
+`<facets xmlns="http://expath.org/ns/facet">`
+    `<facet-definition name="Century">`
+        `<range type="xs:year">`
+            `<bucket lt="0001" name="BC dates" order="22"/>`
+            `<bucket gt="0001-01-01" lt="0100-01-01" name="1-100" order="21"/>`
+        `</range>`
+        `<group-by type="xs:date">`
+            `<sub-path>/@syriaca-computed-start</sub-path>`
+        `</group-by>`
+        `<max-values show="5">40</max-values>`
+        `<order-by direction="descending">order</order-by>`
+    `</facet-definition>`
+    `<facet-definition name="Sex or Gender">`
+        `<group-by>`
+            `<sub-path>descendant::tei:sex/text()</sub-path>`
+        `</group-by>`
+        `<max-values show="5">40</max-values>`
+        `<order-by direction="ascending">count</order-by>`
+    `</facet-definition>`
+`</facets>`
