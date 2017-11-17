@@ -60,7 +60,7 @@ search-config.xml example:
 </search-config>
 ```
 ### Optional Add facets:
-Add a facet-definition.xml file to the module subdirectory. 
+Add a facet-def.xml file to the module subdirectory. 
 Facets should be defined according to the EXPath specifications: http://expath.org/spec/facet
 
 See example: 
